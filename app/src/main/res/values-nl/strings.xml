@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Microfoon voorbereiden…</string>
+    <string name="status_listening">Aan het luisteren</string>
+    <string name="status_permission_required">Toestemming voor de microfoon is vereist.</string>
+    <string name="status_permission_denied">Microfoontoestemming geweigerd. Schakel deze in via de systeeminstellingen om geluid te meten.</string>
+    <string name="status_microphone_unavailable">De microfoon is niet beschikbaar op dit apparaat.</string>
+    <string name="status_microphone_start_failed">De microfoon kon niet worden gestart.</string>
+    <string name="status_microphone_read_error">Het lezen van de microfoon is onverwacht gestopt.</string>
+    <string name="status_audio_permission_missing">Er is geen microfoontoestemming verleend.</string>
+    <string name="status_microphone_busy">De microfoon is in gebruik of niet beschikbaar.</string>
+    <string name="calibrate">Kalibreren</string>
+    <string name="keep_screen_on">Houd het scherm aan tijdens het meten</string>
+    <string name="calibration_title">NoiseMeter kalibreren</string>
+    <string name="calibration_reference">Referentiewaarde in dB</string>
+    <string name="calibration_measured">Gemeten waarde: %1$.1f dB</string>
+    <string name="calibration_help">Voer een betrouwbare meting van een geluidsniveaumeter in. Deze correctie op basis van één punt wordt opgeslagen.</string>
+    <string name="calibration_unavailable">Wacht op een microfoonmeting voordat je kalibreert.</string>
+    <string name="calibration_saved">Kalibratie opgeslagen</string>
+    <string name="calibration_reset">Kalibratie hersteld</string>
+    <string name="reference_range">Voer een referentie van %1$d tot %2$d dB in.</string>
+    <string name="use_custom_zones">Aangepaste metergrenzen inschakelen</string>
+    <string name="edit_levels">Niveaus bewerken</string>
+    <string name="thresholds_title">Meterniveaus</string>
+    <string name="thresholds_help">Stel het meterbereik en de overgangen in. Waarden moeten oplopen van minimum naar maximum.</string>
+    <string name="gauge_minimum">Minimaal meterniveau, dB</string>
+    <string name="orange_boundary">Groen naar oranje, dB</string>
+    <string name="red_boundary">Oranje naar rood, dB</string>
+    <string name="gauge_maximum">Maximaal meterniveau, dB</string>
+    <string name="thresholds_invalid">Gebruik oplopende waarden van 20 tot 120 dB: min., oranje, rood, max.</string>
+    <string name="thresholds_saved">Metergrenzen opgeslagen</string>
+    <string name="save">Opslaan</string>
+    <string name="cancel">Annuleren</string>
+    <string name="reset">Herstellen</string>
+</resources>

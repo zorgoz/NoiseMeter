@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Preparing microphone…</string>
+    <string name="status_listening">Listening</string>
+    <string name="status_permission_required">Microphone permission is required.</string>
+    <string name="status_permission_denied">Microphone permission denied. Enable it in system settings to measure noise.</string>
+    <string name="status_microphone_unavailable">Microphone is unavailable on this device.</string>
+    <string name="status_microphone_start_failed">The microphone could not start.</string>
+    <string name="status_microphone_read_error">Microphone reading stopped unexpectedly.</string>
+    <string name="status_audio_permission_missing">Microphone permission is not granted.</string>
+    <string name="status_microphone_busy">Microphone is in use or unavailable.</string>
+    <string name="calibrate">Calibrate</string>
+    <string name="keep_screen_on">Keep screen on while measuring</string>
+    <string name="calibration_title">Calibrate NoiseMeter</string>
+    <string name="calibration_reference">Reference value in dB</string>
+    <string name="calibration_measured">Measured value: %1$.1f dB</string>
+    <string name="calibration_help">Enter a trusted sound level meter reading. This one-point correction will be saved.</string>
+    <string name="calibration_unavailable">Wait for a microphone reading before calibrating.</string>
+    <string name="calibration_saved">Calibration saved</string>
+    <string name="calibration_reset">Calibration reset</string>
+    <string name="reference_range">Enter a reference from %1$d to %2$d dB.</string>
+    <string name="use_custom_zones">Enable custom gauge boundaries</string>
+    <string name="edit_levels">Edit levels</string>
+    <string name="thresholds_title">Gauge levels</string>
+    <string name="thresholds_help">Set the gauge range and transitions. Values must increase from minimum to maximum.</string>
+    <string name="gauge_minimum">Gauge minimum, dB</string>
+    <string name="orange_boundary">Green to orange, dB</string>
+    <string name="red_boundary">Orange to red, dB</string>
+    <string name="gauge_maximum">Gauge maximum, dB</string>
+    <string name="thresholds_invalid">Use increasing values from 20 to 120 dB: min, orange, red, max.</string>
+    <string name="thresholds_saved">Gauge boundaries saved</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="reset">Reset</string>
+</resources>

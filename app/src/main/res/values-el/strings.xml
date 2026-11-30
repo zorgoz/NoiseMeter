@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Προετοιμασία μικροφώνου…</string>
+    <string name="status_listening">Ακρόαση</string>
+    <string name="status_permission_required">Απαιτείται άδεια μικροφώνου.</string>
+    <string name="status_permission_denied">Η άδεια μικροφώνου απορρίφθηκε. Ενεργοποιήστε την στις ρυθμίσεις συστήματος για να μετράτε θόρυβο.</string>
+    <string name="status_microphone_unavailable">Το μικρόφωνο δεν είναι διαθέσιμο σε αυτήν τη συσκευή.</string>
+    <string name="status_microphone_start_failed">Δεν ήταν δυνατή η εκκίνηση του μικροφώνου.</string>
+    <string name="status_microphone_read_error">Η ανάγνωση από το μικρόφωνο διακόπηκε απρόσμενα.</string>
+    <string name="status_audio_permission_missing">Δεν έχει παραχωρηθεί άδεια μικροφώνου.</string>
+    <string name="status_microphone_busy">Το μικρόφωνο χρησιμοποιείται ή δεν είναι διαθέσιμο.</string>
+    <string name="calibrate">Βαθμονόμηση</string>
+    <string name="keep_screen_on">Διατήρηση ενεργής οθόνης κατά τη μέτρηση</string>
+    <string name="calibration_title">Βαθμονόμηση NoiseMeter</string>
+    <string name="calibration_reference">Τιμή αναφοράς σε dB</string>
+    <string name="calibration_measured">Μετρημένη τιμή: %1$.1f dB</string>
+    <string name="calibration_help">Εισαγάγετε μια αξιόπιστη ένδειξη μετρητή στάθμης ήχου. Αυτή η διόρθωση ενός σημείου θα αποθηκευτεί.</string>
+    <string name="calibration_unavailable">Περιμένετε μια ένδειξη από το μικρόφωνο πριν τη βαθμονόμηση.</string>
+    <string name="calibration_saved">Η βαθμονόμηση αποθηκεύτηκε</string>
+    <string name="calibration_reset">Η βαθμονόμηση επαναφέρθηκε</string>
+    <string name="reference_range">Εισαγάγετε τιμή αναφοράς από %1$d έως %2$d dB.</string>
+    <string name="use_custom_zones">Ενεργοποίηση προσαρμοσμένων ορίων δείκτη</string>
+    <string name="edit_levels">Επεξεργασία επιπέδων</string>
+    <string name="thresholds_title">Επίπεδα δείκτη</string>
+    <string name="thresholds_help">Ορίστε το εύρος και τις μεταβάσεις του δείκτη. Οι τιμές πρέπει να αυξάνονται από το ελάχιστο έως το μέγιστο.</string>
+    <string name="gauge_minimum">Ελάχιστο δείκτη, dB</string>
+    <string name="orange_boundary">Πράσινο σε πορτοκαλί, dB</string>
+    <string name="red_boundary">Πορτοκαλί σε κόκκινο, dB</string>
+    <string name="gauge_maximum">Μέγιστο δείκτη, dB</string>
+    <string name="thresholds_invalid">Χρησιμοποιήστε αυξανόμενες τιμές από 20 έως 120 dB: ελάχ., πορτοκαλί, κόκκινο, μέγ.</string>
+    <string name="thresholds_saved">Τα όρια του δείκτη αποθηκεύτηκαν</string>
+    <string name="save">Αποθήκευση</string>
+    <string name="cancel">Ακύρωση</string>
+    <string name="reset">Επαναφορά</string>
+</resources>

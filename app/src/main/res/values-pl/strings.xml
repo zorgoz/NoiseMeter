@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Przygotowywanie mikrofonu…</string>
+    <string name="status_listening">Nasłuchiwanie</string>
+    <string name="status_permission_required">Wymagane jest zezwolenie na dostęp do mikrofonu.</string>
+    <string name="status_permission_denied">Odmówiono dostępu do mikrofonu. Włącz go w ustawieniach systemu, aby mierzyć hałas.</string>
+    <string name="status_microphone_unavailable">Mikrofon jest niedostępny na tym urządzeniu.</string>
+    <string name="status_microphone_start_failed">Nie udało się uruchomić mikrofonu.</string>
+    <string name="status_microphone_read_error">Odczyt z mikrofonu został nieoczekiwanie zatrzymany.</string>
+    <string name="status_audio_permission_missing">Nie przyznano dostępu do mikrofonu.</string>
+    <string name="status_microphone_busy">Mikrofon jest używany lub niedostępny.</string>
+    <string name="calibrate">Kalibruj</string>
+    <string name="keep_screen_on">Pozostaw ekran włączony podczas pomiaru</string>
+    <string name="calibration_title">Kalibracja NoiseMeter</string>
+    <string name="calibration_reference">Wartość referencyjna w dB</string>
+    <string name="calibration_measured">Zmierzona wartość: %1$.1f dB</string>
+    <string name="calibration_help">Wprowadź odczyt z zaufanego miernika poziomu dźwięku. Ta korekta jednopunktowa zostanie zapisana.</string>
+    <string name="calibration_unavailable">Przed kalibracją poczekaj na odczyt z mikrofonu.</string>
+    <string name="calibration_saved">Kalibracja zapisana</string>
+    <string name="calibration_reset">Kalibracja zresetowana</string>
+    <string name="reference_range">Wprowadź wartość referencyjną od %1$d do %2$d dB.</string>
+    <string name="use_custom_zones">Włącz niestandardowe granice skali</string>
+    <string name="edit_levels">Edytuj poziomy</string>
+    <string name="thresholds_title">Poziomy skali</string>
+    <string name="thresholds_help">Ustaw zakres skali i przejścia. Wartości muszą rosnąć od minimum do maksimum.</string>
+    <string name="gauge_minimum">Minimum skali, dB</string>
+    <string name="orange_boundary">Z zielonego do pomarańczowego, dB</string>
+    <string name="red_boundary">Z pomarańczowego do czerwonego, dB</string>
+    <string name="gauge_maximum">Maksimum skali, dB</string>
+    <string name="thresholds_invalid">Użyj rosnących wartości od 20 do 120 dB: min., pomarańczowe, czerwone, maks.</string>
+    <string name="thresholds_saved">Granice skali zapisane</string>
+    <string name="save">Zapisz</string>
+    <string name="cancel">Anuluj</string>
+    <string name="reset">Resetuj</string>
+</resources>

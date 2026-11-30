@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Mikrofon előkészítése…</string>
+    <string name="status_listening">Figyelés</string>
+    <string name="status_permission_required">Mikrofonengedély szükséges.</string>
+    <string name="status_permission_denied">A mikrofonhoz való hozzáférés megtagadva. A zajméréshez engedélyezd a rendszerbeállításokban.</string>
+    <string name="status_microphone_unavailable">A mikrofon nem érhető el ezen az eszközön.</string>
+    <string name="status_microphone_start_failed">A mikrofon nem indítható el.</string>
+    <string name="status_microphone_read_error">A mikrofon leolvasása váratlanul leállt.</string>
+    <string name="status_audio_permission_missing">A mikrofonhasználat nincs engedélyezve.</string>
+    <string name="status_microphone_busy">A mikrofon használatban van, vagy nem érhető el.</string>
+    <string name="calibrate">Kalibrálás</string>
+    <string name="keep_screen_on">Képernyő bekapcsolva tartása mérés közben</string>
+    <string name="calibration_title">NoiseMeter kalibrálása</string>
+    <string name="calibration_reference">Referenciaérték dB-ben</string>
+    <string name="calibration_measured">Mért érték: %1$.1f dB</string>
+    <string name="calibration_help">Adj meg egy megbízható hangszintmérő leolvasott értékét. Ez az egypontos korrekció el lesz mentve.</string>
+    <string name="calibration_unavailable">Kalibrálás előtt várj a mikrofon mérési értékére.</string>
+    <string name="calibration_saved">Kalibrálás mentve</string>
+    <string name="calibration_reset">Kalibrálás visszaállítva</string>
+    <string name="reference_range">Adj meg egy referenciaértéket %1$d és %2$d dB között.</string>
+    <string name="use_custom_zones">Egyéni mérőhatárok engedélyezése</string>
+    <string name="edit_levels">Szintek szerkesztése</string>
+    <string name="thresholds_title">Mérőskálaszintek</string>
+    <string name="thresholds_help">Állítsd be a skála tartományát és átmeneteit. Az értékeknek a minimumtól a maximumig növekedniük kell.</string>
+    <string name="gauge_minimum">Skála minimuma, dB</string>
+    <string name="orange_boundary">Zöldből narancssárgába, dB</string>
+    <string name="red_boundary">Narancssárgából pirosba, dB</string>
+    <string name="gauge_maximum">Skála maximuma, dB</string>
+    <string name="thresholds_invalid">Használj növekvő értékeket 20 és 120 dB között: min., narancs, piros, max.</string>
+    <string name="thresholds_saved">Skálahatárok mentve</string>
+    <string name="save">Mentés</string>
+    <string name="cancel">Mégse</string>
+    <string name="reset">Visszaállítás</string>
+</resources>

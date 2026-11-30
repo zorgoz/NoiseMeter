@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Mikrofoni ettevalmistamine…</string>
+    <string name="status_listening">Kuulamine</string>
+    <string name="status_permission_required">Mikrofoni kasutamiseks on vaja luba.</string>
+    <string name="status_permission_denied">Mikrofoni kasutamise luba on keelatud. Müra mõõtmiseks luba see süsteemi seadetes.</string>
+    <string name="status_microphone_unavailable">Mikrofon pole selles seadmes saadaval.</string>
+    <string name="status_microphone_start_failed">Mikrofoni ei saanud käivitada.</string>
+    <string name="status_microphone_read_error">Mikrofoni mõõtmine katkes ootamatult.</string>
+    <string name="status_audio_permission_missing">Mikrofoni kasutamise luba pole antud.</string>
+    <string name="status_microphone_busy">Mikrofon on kasutusel või pole saadaval.</string>
+    <string name="calibrate">Kalibreeri</string>
+    <string name="keep_screen_on">Hoia ekraan mõõtmise ajal sisse lülitatud</string>
+    <string name="calibration_title">NoiseMeteri kalibreerimine</string>
+    <string name="calibration_reference">Kontrollväärtus dB-des</string>
+    <string name="calibration_measured">Mõõdetud väärtus: %1$.1f dB</string>
+    <string name="calibration_help">Sisesta usaldusväärse helitaseme mõõtja näit. See ühepunktine parandus salvestatakse.</string>
+    <string name="calibration_unavailable">Enne kalibreerimist oota mikrofoni näitu.</string>
+    <string name="calibration_saved">Kalibreerimine salvestatud</string>
+    <string name="calibration_reset">Kalibreerimine lähtestatud</string>
+    <string name="reference_range">Sisesta kontrollväärtus vahemikus %1$d kuni %2$d dB.</string>
+    <string name="use_custom_zones">Luba kohandatud skaalapiirid</string>
+    <string name="edit_levels">Muuda tasemeid</string>
+    <string name="thresholds_title">Skaala tasemed</string>
+    <string name="thresholds_help">Määra skaala vahemik ja üleminekud. Väärtused peavad kasvama miinimumist maksimumini.</string>
+    <string name="gauge_minimum">Skaala miinimum, dB</string>
+    <string name="orange_boundary">Rohelisest oranžiks, dB</string>
+    <string name="red_boundary">Oranžist punaseks, dB</string>
+    <string name="gauge_maximum">Skaala maksimum, dB</string>
+    <string name="thresholds_invalid">Kasuta kasvavaid väärtusi 20–120 dB: min, oranž, punane, maks.</string>
+    <string name="thresholds_saved">Skaalapiirid salvestatud</string>
+    <string name="save">Salvesta</string>
+    <string name="cancel">Tühista</string>
+    <string name="reset">Lähtesta</string>
+</resources>

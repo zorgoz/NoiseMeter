@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Forbereder mikrofon…</string>
+    <string name="status_listening">Lytter</string>
+    <string name="status_permission_required">Der kræves adgang til mikrofonen.</string>
+    <string name="status_permission_denied">Mikrofonadgang nægtet. Giv adgang i systemindstillingerne for at måle støj.</string>
+    <string name="status_microphone_unavailable">Mikrofonen er ikke tilgængelig på denne enhed.</string>
+    <string name="status_microphone_start_failed">Mikrofonen kunne ikke startes.</string>
+    <string name="status_microphone_read_error">Mikrofonaflæsningen stoppede uventet.</string>
+    <string name="status_audio_permission_missing">Der er ikke givet adgang til mikrofonen.</string>
+    <string name="status_microphone_busy">Mikrofonen er i brug eller utilgængelig.</string>
+    <string name="calibrate">Kalibrér</string>
+    <string name="keep_screen_on">Hold skærmen tændt under måling</string>
+    <string name="calibration_title">Kalibrér NoiseMeter</string>
+    <string name="calibration_reference">Referenceværdi i dB</string>
+    <string name="calibration_measured">Målt værdi: %1$.1f dB</string>
+    <string name="calibration_help">Indtast en pålidelig aflæsning fra et lydniveaumåler. Denne korrektion ud fra ét punkt gemmes.</string>
+    <string name="calibration_unavailable">Vent på en mikrofonmåling, før du kalibrerer.</string>
+    <string name="calibration_saved">Kalibrering gemt</string>
+    <string name="calibration_reset">Kalibrering nulstillet</string>
+    <string name="reference_range">Indtast en reference fra %1$d til %2$d dB.</string>
+    <string name="use_custom_zones">Aktivér brugerdefinerede målergrænser</string>
+    <string name="edit_levels">Rediger niveauer</string>
+    <string name="thresholds_title">Målerniveauer</string>
+    <string name="thresholds_help">Angiv målerens område og overgange. Værdierne skal stige fra minimum til maksimum.</string>
+    <string name="gauge_minimum">Målerens minimum, dB</string>
+    <string name="orange_boundary">Grøn til orange, dB</string>
+    <string name="red_boundary">Orange til rød, dB</string>
+    <string name="gauge_maximum">Målerens maksimum, dB</string>
+    <string name="thresholds_invalid">Brug stigende værdier fra 20 til 120 dB: min., orange, rød, maks.</string>
+    <string name="thresholds_saved">Målergrænser gemt</string>
+    <string name="save">Gem</string>
+    <string name="cancel">Annuller</string>
+    <string name="reset">Nulstil</string>
+</resources>

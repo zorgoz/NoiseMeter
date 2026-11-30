@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Príprava mikrofónu…</string>
+    <string name="status_listening">Počúvanie</string>
+    <string name="status_permission_required">Vyžaduje sa povolenie na používanie mikrofónu.</string>
+    <string name="status_permission_denied">Prístup k mikrofónu bol zamietnutý. Na meranie hluku ho povoľte v nastaveniach systému.</string>
+    <string name="status_microphone_unavailable">Mikrofón nie je na tomto zariadení dostupný.</string>
+    <string name="status_microphone_start_failed">Mikrofón sa nepodarilo spustiť.</string>
+    <string name="status_microphone_read_error">Čítanie z mikrofónu sa nečakane zastavilo.</string>
+    <string name="status_audio_permission_missing">Povolenie na používanie mikrofónu nebolo udelené.</string>
+    <string name="status_microphone_busy">Mikrofón sa používa alebo nie je dostupný.</string>
+    <string name="calibrate">Kalibrovať</string>
+    <string name="keep_screen_on">Počas merania ponechať obrazovku zapnutú</string>
+    <string name="calibration_title">Kalibrácia NoiseMeter</string>
+    <string name="calibration_reference">Referenčná hodnota v dB</string>
+    <string name="calibration_measured">Nameraná hodnota: %1$.1f dB</string>
+    <string name="calibration_help">Zadajte spoľahlivú hodnotu z merača hladiny zvuku. Táto jednobodová korekcia sa uloží.</string>
+    <string name="calibration_unavailable">Pred kalibráciou počkajte na hodnotu z mikrofónu.</string>
+    <string name="calibration_saved">Kalibrácia uložená</string>
+    <string name="calibration_reset">Kalibrácia obnovená</string>
+    <string name="reference_range">Zadajte referenčnú hodnotu od %1$d do %2$d dB.</string>
+    <string name="use_custom_zones">Povoliť vlastné hranice stupnice</string>
+    <string name="edit_levels">Upraviť úrovne</string>
+    <string name="thresholds_title">Úrovne stupnice</string>
+    <string name="thresholds_help">Nastavte rozsah a prechody stupnice. Hodnoty musia rásť od minima po maximum.</string>
+    <string name="gauge_minimum">Minimum stupnice, dB</string>
+    <string name="orange_boundary">Zo zelenej do oranžovej, dB</string>
+    <string name="red_boundary">Z oranžovej do červenej, dB</string>
+    <string name="gauge_maximum">Maximum stupnice, dB</string>
+    <string name="thresholds_invalid">Použite rastúce hodnoty od 20 do 120 dB: min., oranžová, červená, max.</string>
+    <string name="thresholds_saved">Hranice stupnice uložené</string>
+    <string name="save">Uložiť</string>
+    <string name="cancel">Zrušiť</string>
+    <string name="reset">Obnoviť</string>
+</resources>

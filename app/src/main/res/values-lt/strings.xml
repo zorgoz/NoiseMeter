@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Ruošiamas mikrofonas…</string>
+    <string name="status_listening">Klausomasi</string>
+    <string name="status_permission_required">Reikalingas mikrofono leidimas.</string>
+    <string name="status_permission_denied">Prieiga prie mikrofono atmesta. Norėdami matuoti triukšmą, įjunkite ją sistemos nustatymuose.</string>
+    <string name="status_microphone_unavailable">Šiame įrenginyje mikrofonas nepasiekiamas.</string>
+    <string name="status_microphone_start_failed">Nepavyko paleisti mikrofono.</string>
+    <string name="status_microphone_read_error">Mikrofono rodmenų nuskaitymas netikėtai nutrūko.</string>
+    <string name="status_audio_permission_missing">Mikrofono naudojimas neleidžiamas.</string>
+    <string name="status_microphone_busy">Mikrofonas naudojamas arba nepasiekiamas.</string>
+    <string name="calibrate">Kalibruoti</string>
+    <string name="keep_screen_on">Matuojant laikyti ekraną įjungtą</string>
+    <string name="calibration_title">„NoiseMeter“ kalibravimas</string>
+    <string name="calibration_reference">Atskaitos reikšmė dB</string>
+    <string name="calibration_measured">Išmatuota reikšmė: %1$.1f dB</string>
+    <string name="calibration_help">Įveskite patikimo garso lygio matuoklio rodmenį. Ši vieno taško pataisa bus išsaugota.</string>
+    <string name="calibration_unavailable">Prieš kalibruodami palaukite mikrofono rodmens.</string>
+    <string name="calibration_saved">Kalibravimas išsaugotas</string>
+    <string name="calibration_reset">Kalibravimas atstatytas</string>
+    <string name="reference_range">Įveskite atskaitos reikšmę nuo %1$d iki %2$d dB.</string>
+    <string name="use_custom_zones">Įjungti pasirinktines skalės ribas</string>
+    <string name="edit_levels">Redaguoti lygius</string>
+    <string name="thresholds_title">Skalės lygiai</string>
+    <string name="thresholds_help">Nustatykite skalės diapazoną ir perėjimus. Reikšmės turi didėti nuo minimumo iki maksimumo.</string>
+    <string name="gauge_minimum">Skalės minimumas, dB</string>
+    <string name="orange_boundary">Iš žalios į oranžinę, dB</string>
+    <string name="red_boundary">Iš oranžinės į raudoną, dB</string>
+    <string name="gauge_maximum">Skalės maksimumas, dB</string>
+    <string name="thresholds_invalid">Naudokite didėjančias reikšmes nuo 20 iki 120 dB: min., oranžinė, raudona, maks.</string>
+    <string name="thresholds_saved">Skalės ribos išsaugotos</string>
+    <string name="save">Išsaugoti</string>
+    <string name="cancel">Atšaukti</string>
+    <string name="reset">Atstatyti</string>
+</resources>

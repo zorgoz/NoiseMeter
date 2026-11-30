@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Pripravljanje mikrofona…</string>
+    <string name="status_listening">Poslušanje</string>
+    <string name="status_permission_required">Potrebno je dovoljenje za mikrofon.</string>
+    <string name="status_permission_denied">Dovoljenje za mikrofon je zavrnjeno. Za merjenje hrupa ga omogočite v sistemskih nastavitvah.</string>
+    <string name="status_microphone_unavailable">Mikrofon ni na voljo v tej napravi.</string>
+    <string name="status_microphone_start_failed">Mikrofona ni bilo mogoče zagnati.</string>
+    <string name="status_microphone_read_error">Branje mikrofona se je nepričakovano ustavilo.</string>
+    <string name="status_audio_permission_missing">Dovoljenje za mikrofon ni odobreno.</string>
+    <string name="status_microphone_busy">Mikrofon je v uporabi ali ni na voljo.</string>
+    <string name="calibrate">Umeri</string>
+    <string name="keep_screen_on">Med merjenjem naj zaslon ostane vklopljen</string>
+    <string name="calibration_title">Umerjanje aplikacije NoiseMeter</string>
+    <string name="calibration_reference">Referenčna vrednost v dB</string>
+    <string name="calibration_measured">Izmerjena vrednost: %1$.1f dB</string>
+    <string name="calibration_help">Vnesite zanesljiv odčitek merilnika ravni zvoka. Ta enotočkovna poprava bo shranjena.</string>
+    <string name="calibration_unavailable">Pred umerjanjem počakajte na odčitek mikrofona.</string>
+    <string name="calibration_saved">Umerjanje je shranjeno</string>
+    <string name="calibration_reset">Umerjanje je ponastavljeno</string>
+    <string name="reference_range">Vnesite referenčno vrednost od %1$d do %2$d dB.</string>
+    <string name="use_custom_zones">Omogoči prilagojene meje lestvice</string>
+    <string name="edit_levels">Uredi ravni</string>
+    <string name="thresholds_title">Ravni lestvice</string>
+    <string name="thresholds_help">Nastavite obseg in prehode lestvice. Vrednosti morajo naraščati od najmanjše do največje.</string>
+    <string name="gauge_minimum">Minimum lestvice, dB</string>
+    <string name="orange_boundary">Iz zelene v oranžno, dB</string>
+    <string name="red_boundary">Iz oranžne v rdečo, dB</string>
+    <string name="gauge_maximum">Maksimum lestvice, dB</string>
+    <string name="thresholds_invalid">Uporabite naraščajoče vrednosti od 20 do 120 dB: min., oranžna, rdeča, maks.</string>
+    <string name="thresholds_saved">Meje lestvice so shranjene</string>
+    <string name="save">Shrani</string>
+    <string name="cancel">Prekliči</string>
+    <string name="reset">Ponastavi</string>
+</resources>

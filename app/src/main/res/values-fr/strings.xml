@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Préparation du micro…</string>
+    <string name="status_listening">Écoute en cours</string>
+    <string name="status_permission_required">L’autorisation d’utiliser le micro est requise.</string>
+    <string name="status_permission_denied">Autorisation du micro refusée. Activez-la dans les paramètres système pour mesurer le bruit.</string>
+    <string name="status_microphone_unavailable">Le micro n’est pas disponible sur cet appareil.</string>
+    <string name="status_microphone_start_failed">Impossible de démarrer le micro.</string>
+    <string name="status_microphone_read_error">La lecture du micro s’est arrêtée de façon inattendue.</string>
+    <string name="status_audio_permission_missing">L’autorisation d’utiliser le micro n’a pas été accordée.</string>
+    <string name="status_microphone_busy">Le micro est occupé ou indisponible.</string>
+    <string name="calibrate">Étalonner</string>
+    <string name="keep_screen_on">Garder l’écran allumé pendant la mesure</string>
+    <string name="calibration_title">Étalonner NoiseMeter</string>
+    <string name="calibration_reference">Valeur de référence en dB</string>
+    <string name="calibration_measured">Valeur mesurée : %1$.1f dB</string>
+    <string name="calibration_help">Saisissez la mesure fiable d’un sonomètre. Cette correction en un point sera enregistrée.</string>
+    <string name="calibration_unavailable">Attendez une mesure du micro avant d’étalonner.</string>
+    <string name="calibration_saved">Étalonnage enregistré</string>
+    <string name="calibration_reset">Étalonnage réinitialisé</string>
+    <string name="reference_range">Saisissez une référence comprise entre %1$d et %2$d dB.</string>
+    <string name="use_custom_zones">Activer les limites personnalisées de la jauge</string>
+    <string name="edit_levels">Modifier les niveaux</string>
+    <string name="thresholds_title">Niveaux de la jauge</string>
+    <string name="thresholds_help">Définissez la plage et les transitions de la jauge. Les valeurs doivent augmenter du minimum au maximum.</string>
+    <string name="gauge_minimum">Minimum de la jauge, dB</string>
+    <string name="orange_boundary">Vert vers orange, dB</string>
+    <string name="red_boundary">Orange vers rouge, dB</string>
+    <string name="gauge_maximum">Maximum de la jauge, dB</string>
+    <string name="thresholds_invalid">Utilisez des valeurs croissantes de 20 à 120 dB : min., orange, rouge, max.</string>
+    <string name="thresholds_saved">Limites de la jauge enregistrées</string>
+    <string name="save">Enregistrer</string>
+    <string name="cancel">Annuler</string>
+    <string name="reset">Réinitialiser</string>
+</resources>

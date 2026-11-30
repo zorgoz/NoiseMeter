@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Valmistellaan mikrofonia…</string>
+    <string name="status_listening">Kuunnellaan</string>
+    <string name="status_permission_required">Mikrofonin käyttöoikeus vaaditaan.</string>
+    <string name="status_permission_denied">Mikrofonin käyttö estetty. Salli se järjestelmäasetuksissa melun mittaamiseksi.</string>
+    <string name="status_microphone_unavailable">Mikrofoni ei ole käytettävissä tässä laitteessa.</string>
+    <string name="status_microphone_start_failed">Mikrofonia ei voitu käynnistää.</string>
+    <string name="status_microphone_read_error">Mikrofonin lukeminen keskeytyi odottamatta.</string>
+    <string name="status_audio_permission_missing">Mikrofonin käyttöoikeutta ei ole myönnetty.</string>
+    <string name="status_microphone_busy">Mikrofoni on käytössä tai sitä ei ole käytettävissä.</string>
+    <string name="calibrate">Kalibroi</string>
+    <string name="keep_screen_on">Pidä näyttö päällä mittauksen aikana</string>
+    <string name="calibration_title">Kalibroi NoiseMeter</string>
+    <string name="calibration_reference">Viitearvo desibeleinä</string>
+    <string name="calibration_measured">Mitattu arvo: %1$.1f dB</string>
+    <string name="calibration_help">Syötä luotettavan äänitasomittarin lukema. Tämä yksipistekorjaus tallennetaan.</string>
+    <string name="calibration_unavailable">Odota mikrofonin mittaustulosta ennen kalibrointia.</string>
+    <string name="calibration_saved">Kalibrointi tallennettu</string>
+    <string name="calibration_reset">Kalibrointi nollattu</string>
+    <string name="reference_range">Syötä viitearvo väliltä %1$d–%2$d dB.</string>
+    <string name="use_custom_zones">Ota mukautetut mittarirajat käyttöön</string>
+    <string name="edit_levels">Muokkaa tasoja</string>
+    <string name="thresholds_title">Mittarin tasot</string>
+    <string name="thresholds_help">Määritä mittarin alue ja siirtymät. Arvojen on kasvettava minimistä maksimiin.</string>
+    <string name="gauge_minimum">Mittarin vähimmäisarvo, dB</string>
+    <string name="orange_boundary">Vihreästä oranssiin, dB</string>
+    <string name="red_boundary">Oranssista punaiseen, dB</string>
+    <string name="gauge_maximum">Mittarin enimmäisarvo, dB</string>
+    <string name="thresholds_invalid">Käytä kasvavia arvoja väliltä 20–120 dB: min, oranssi, punainen, maks.</string>
+    <string name="thresholds_saved">Mittarirajat tallennettu</string>
+    <string name="save">Tallenna</string>
+    <string name="cancel">Peruuta</string>
+    <string name="reset">Nollaa</string>
+</resources>

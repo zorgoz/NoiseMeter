@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Mikrofon wird vorbereitet…</string>
+    <string name="status_listening">Aufnahme läuft</string>
+    <string name="status_permission_required">Die Mikrofonberechtigung ist erforderlich.</string>
+    <string name="status_permission_denied">Mikrofonberechtigung verweigert. Aktiviere sie in den Systemeinstellungen, um Geräusche zu messen.</string>
+    <string name="status_microphone_unavailable">Das Mikrofon ist auf diesem Gerät nicht verfügbar.</string>
+    <string name="status_microphone_start_failed">Das Mikrofon konnte nicht gestartet werden.</string>
+    <string name="status_microphone_read_error">Die Mikrofonmessung wurde unerwartet beendet.</string>
+    <string name="status_audio_permission_missing">Die Mikrofonberechtigung wurde nicht erteilt.</string>
+    <string name="status_microphone_busy">Das Mikrofon wird verwendet oder ist nicht verfügbar.</string>
+    <string name="calibrate">Kalibrieren</string>
+    <string name="keep_screen_on">Bildschirm während der Messung eingeschaltet lassen</string>
+    <string name="calibration_title">NoiseMeter kalibrieren</string>
+    <string name="calibration_reference">Referenzwert in dB</string>
+    <string name="calibration_measured">Gemessener Wert: %1$.1f dB</string>
+    <string name="calibration_help">Gib den zuverlässigen Messwert eines Schallpegelmessers ein. Diese Einpunktkorrektur wird gespeichert.</string>
+    <string name="calibration_unavailable">Warte vor der Kalibrierung auf einen Mikrofonmesswert.</string>
+    <string name="calibration_saved">Kalibrierung gespeichert</string>
+    <string name="calibration_reset">Kalibrierung zurückgesetzt</string>
+    <string name="reference_range">Gib einen Referenzwert von %1$d bis %2$d dB ein.</string>
+    <string name="use_custom_zones">Eigene Messbereichsgrenzen aktivieren</string>
+    <string name="edit_levels">Pegel bearbeiten</string>
+    <string name="thresholds_title">Messpegel</string>
+    <string name="thresholds_help">Lege den Messbereich und die Übergänge fest. Die Werte müssen vom Minimum zum Maximum ansteigen.</string>
+    <string name="gauge_minimum">Mindestwert der Anzeige, dB</string>
+    <string name="orange_boundary">Grün zu Orange, dB</string>
+    <string name="red_boundary">Orange zu Rot, dB</string>
+    <string name="gauge_maximum">Höchstwert der Anzeige, dB</string>
+    <string name="thresholds_invalid">Verwende ansteigende Werte von 20 bis 120 dB: Min., Orange, Rot, Max.</string>
+    <string name="thresholds_saved">Messbereichsgrenzen gespeichert</string>
+    <string name="save">Speichern</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="reset">Zurücksetzen</string>
+</resources>

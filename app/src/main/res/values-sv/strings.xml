@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Förbereder mikrofon…</string>
+    <string name="status_listening">Lyssnar</string>
+    <string name="status_permission_required">Behörighet till mikrofonen krävs.</string>
+    <string name="status_permission_denied">Mikrofonbehörighet nekades. Aktivera den i systeminställningarna för att mäta ljud.</string>
+    <string name="status_microphone_unavailable">Mikrofonen är inte tillgänglig på den här enheten.</string>
+    <string name="status_microphone_start_failed">Mikrofonen kunde inte startas.</string>
+    <string name="status_microphone_read_error">Mikrofonavläsningen avbröts oväntat.</string>
+    <string name="status_audio_permission_missing">Mikrofonbehörighet har inte beviljats.</string>
+    <string name="status_microphone_busy">Mikrofonen används eller är inte tillgänglig.</string>
+    <string name="calibrate">Kalibrera</string>
+    <string name="keep_screen_on">Håll skärmen på under mätning</string>
+    <string name="calibration_title">Kalibrera NoiseMeter</string>
+    <string name="calibration_reference">Referensvärde i dB</string>
+    <string name="calibration_measured">Uppmätt värde: %1$.1f dB</string>
+    <string name="calibration_help">Ange en tillförlitlig avläsning från en ljudnivåmätare. Den här enpunktskorrigeringen sparas.</string>
+    <string name="calibration_unavailable">Vänta på en mikrofonmätning innan du kalibrerar.</string>
+    <string name="calibration_saved">Kalibrering sparad</string>
+    <string name="calibration_reset">Kalibrering återställd</string>
+    <string name="reference_range">Ange en referens från %1$d till %2$d dB.</string>
+    <string name="use_custom_zones">Aktivera anpassade mätargränser</string>
+    <string name="edit_levels">Redigera nivåer</string>
+    <string name="thresholds_title">Mätarnivåer</string>
+    <string name="thresholds_help">Ange mätarens intervall och övergångar. Värdena måste öka från minimum till maximum.</string>
+    <string name="gauge_minimum">Mätarens minimum, dB</string>
+    <string name="orange_boundary">Grönt till orange, dB</string>
+    <string name="red_boundary">Orange till rött, dB</string>
+    <string name="gauge_maximum">Mätarens maximum, dB</string>
+    <string name="thresholds_invalid">Använd stigande värden från 20 till 120 dB: min, orange, rött, max.</string>
+    <string name="thresholds_saved">Mätargränser sparade</string>
+    <string name="save">Spara</string>
+    <string name="cancel">Avbryt</string>
+    <string name="reset">Återställ</string>
+</resources>

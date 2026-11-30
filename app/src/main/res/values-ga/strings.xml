@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Micreafón á ullmhú…</string>
+    <string name="status_listening">Ag éisteacht</string>
+    <string name="status_permission_required">Tá cead an mhicreafóin riachtanach.</string>
+    <string name="status_permission_denied">Diúltaíodh cead an mhicreafóin. Cumasaigh é i socruithe an chórais chun torann a thomhas.</string>
+    <string name="status_microphone_unavailable">Níl an micreafón ar fáil ar an ngléas seo.</string>
+    <string name="status_microphone_start_failed">Níorbh fhéidir an micreafón a thosú.</string>
+    <string name="status_microphone_read_error">Stop léamh an mhicreafóin gan choinne.</string>
+    <string name="status_audio_permission_missing">Níl cead an mhicreafóin tugtha.</string>
+    <string name="status_microphone_busy">Tá an micreafón in úsáid nó níl sé ar fáil.</string>
+    <string name="calibrate">Calabraigh</string>
+    <string name="keep_screen_on">Coinnigh an scáileán ar siúl agus an tomhas á dhéanamh</string>
+    <string name="calibration_title">Calabraigh NoiseMeter</string>
+    <string name="calibration_reference">Luach tagartha in dB</string>
+    <string name="calibration_measured">Luach tomhaiste: %1$.1f dB</string>
+    <string name="calibration_help">Cuir isteach léamh iontaofa ó mhéadar leibhéal fuaime. Sábhálfar an ceartúchán aonphointe seo.</string>
+    <string name="calibration_unavailable">Fan ar léamh micreafóin sula ndéanfaidh tú calabrú.</string>
+    <string name="calibration_saved">Calabrú sábháilte</string>
+    <string name="calibration_reset">Calabrú athshocraithe</string>
+    <string name="reference_range">Cuir isteach tagairt ó %1$d go %2$d dB.</string>
+    <string name="use_custom_zones">Cumasaigh teorainneacha saincheaptha an tomhaisire</string>
+    <string name="edit_levels">Cuir na leibhéil in eagar</string>
+    <string name="thresholds_title">Leibhéil an tomhaisire</string>
+    <string name="thresholds_help">Socraigh raon agus aistrithe an tomhaisire. Ní mór na luachanna a mhéadú ón íosmhéid go dtí an t-uasmhéid.</string>
+    <string name="gauge_minimum">Íosmhéid an tomhaisire, dB</string>
+    <string name="orange_boundary">Glas go flannbhuí, dB</string>
+    <string name="red_boundary">Flannbhuí go dearg, dB</string>
+    <string name="gauge_maximum">Uasmhéid an tomhaisire, dB</string>
+    <string name="thresholds_invalid">Úsáid luachanna atá ag méadú ó 20 go 120 dB: íosmhéid, flannbhuí, dearg, uasmhéid.</string>
+    <string name="thresholds_saved">Teorainneacha an tomhaisire sábháilte</string>
+    <string name="save">Sábháil</string>
+    <string name="cancel">Cealaigh</string>
+    <string name="reset">Athshocraigh</string>
+</resources>

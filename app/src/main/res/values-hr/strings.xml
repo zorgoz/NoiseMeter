@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Priprema mikrofon...</string>
+    <string name="status_listening">Slušanje</string>
+    <string name="status_permission_required">Potrebno je dopuštenje za mikrofon.</string>
+    <string name="status_permission_denied">Dopuštenje za mikrofon je odbijeno. Omogućite ga u postavkama sustava kako biste mjerili buku.</string>
+    <string name="status_microphone_unavailable">Mikrofon nije dostupan na ovom uređaju.</string>
+    <string name="status_microphone_start_failed">Mikrofon se nije mogao pokrenuti.</string>
+    <string name="status_microphone_read_error">Očitavanje mikrofona neočekivano je zaustavljeno.</string>
+    <string name="status_audio_permission_missing">Dopuštenje za mikrofon nije odobreno.</string>
+    <string name="status_microphone_busy">Mikrofon je u uporabi ili nije dostupan.</string>
+    <string name="calibrate">Kalibriraj</string>
+    <string name="keep_screen_on">Drži zaslon uključen tijekom mjerenja</string>
+    <string name="calibration_title">Kalibriraj NoiseMeter</string>
+    <string name="calibration_reference">Referentna vrijednost u dB</string>
+    <string name="calibration_measured">Izmjerena vrijednost: %1$.1f dB</string>
+    <string name="calibration_help">Unesite pouzdano očitanje mjerača razine zvuka. Ova korekcija u jednoj točki bit će spremljena.</string>
+    <string name="calibration_unavailable">Pričekajte očitanje mikrofona prije kalibriranja.</string>
+    <string name="calibration_saved">Kalibracija je spremljena</string>
+    <string name="calibration_reset">Kalibracija je poništena</string>
+    <string name="reference_range">Unesite referentnu vrijednost od %1$d do %2$d dB.</string>
+    <string name="use_custom_zones">Omogući prilagođene granice mjerila</string>
+    <string name="edit_levels">Uredi razine</string>
+    <string name="thresholds_title">Razine mjerila</string>
+    <string name="thresholds_help">Postavite raspon i prijelaze mjerila. Vrijednosti moraju rasti od minimuma do maksimuma.</string>
+    <string name="gauge_minimum">Minimum mjerila, dB</string>
+    <string name="orange_boundary">Zeleno u narančasto, dB</string>
+    <string name="red_boundary">Narančasto u crveno, dB</string>
+    <string name="gauge_maximum">Maksimum mjerila, dB</string>
+    <string name="thresholds_invalid">Koristite rastuće vrijednosti od 20 do 120 dB: min., narančasto, crveno, maks.</string>
+    <string name="thresholds_saved">Granice mjerila su spremljene</string>
+    <string name="save">Spremi</string>
+    <string name="cancel">Odustani</string>
+    <string name="reset">Vrati izvorno</string>
+</resources>

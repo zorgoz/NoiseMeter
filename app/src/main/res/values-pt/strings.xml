@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">A preparar o microfone…</string>
+    <string name="status_listening">A ouvir</string>
+    <string name="status_permission_required">É necessária a permissão do microfone.</string>
+    <string name="status_permission_denied">Permissão do microfone recusada. Ative-a nas definições do sistema para medir o ruído.</string>
+    <string name="status_microphone_unavailable">O microfone não está disponível neste dispositivo.</string>
+    <string name="status_microphone_start_failed">Não foi possível iniciar o microfone.</string>
+    <string name="status_microphone_read_error">A leitura do microfone foi interrompida inesperadamente.</string>
+    <string name="status_audio_permission_missing">A permissão do microfone não foi concedida.</string>
+    <string name="status_microphone_busy">O microfone está a ser usado ou não está disponível.</string>
+    <string name="calibrate">Calibrar</string>
+    <string name="keep_screen_on">Manter o ecrã ligado durante a medição</string>
+    <string name="calibration_title">Calibrar o NoiseMeter</string>
+    <string name="calibration_reference">Valor de referência em dB</string>
+    <string name="calibration_measured">Valor medido: %1$.1f dB</string>
+    <string name="calibration_help">Introduza uma leitura fiável de um medidor de nível sonoro. Esta correção de um ponto será guardada.</string>
+    <string name="calibration_unavailable">Aguarde uma leitura do microfone antes de calibrar.</string>
+    <string name="calibration_saved">Calibração guardada</string>
+    <string name="calibration_reset">Calibração reposta</string>
+    <string name="reference_range">Introduza uma referência entre %1$d e %2$d dB.</string>
+    <string name="use_custom_zones">Ativar limites personalizados do indicador</string>
+    <string name="edit_levels">Editar níveis</string>
+    <string name="thresholds_title">Níveis do indicador</string>
+    <string name="thresholds_help">Defina o intervalo e as transições do indicador. Os valores devem aumentar do mínimo ao máximo.</string>
+    <string name="gauge_minimum">Mínimo do indicador, dB</string>
+    <string name="orange_boundary">Verde para laranja, dB</string>
+    <string name="red_boundary">Laranja para vermelho, dB</string>
+    <string name="gauge_maximum">Máximo do indicador, dB</string>
+    <string name="thresholds_invalid">Use valores crescentes de 20 a 120 dB: mín., laranja, vermelho, máx.</string>
+    <string name="thresholds_saved">Limites do indicador guardados</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="reset">Repor</string>
+</resources>

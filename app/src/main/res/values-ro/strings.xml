@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Se pregătește microfonul…</string>
+    <string name="status_listening">Se ascultă</string>
+    <string name="status_permission_required">Este necesară permisiunea pentru microfon.</string>
+    <string name="status_permission_denied">Permisiunea pentru microfon a fost refuzată. Activați-o în setările sistemului pentru a măsura zgomotul.</string>
+    <string name="status_microphone_unavailable">Microfonul nu este disponibil pe acest dispozitiv.</string>
+    <string name="status_microphone_start_failed">Microfonul nu a putut fi pornit.</string>
+    <string name="status_microphone_read_error">Citirea microfonului s-a oprit neașteptat.</string>
+    <string name="status_audio_permission_missing">Permisiunea pentru microfon nu a fost acordată.</string>
+    <string name="status_microphone_busy">Microfonul este utilizat sau indisponibil.</string>
+    <string name="calibrate">Calibrează</string>
+    <string name="keep_screen_on">Menține ecranul pornit în timpul măsurării</string>
+    <string name="calibration_title">Calibrează NoiseMeter</string>
+    <string name="calibration_reference">Valoare de referință în dB</string>
+    <string name="calibration_measured">Valoare măsurată: %1$.1f dB</string>
+    <string name="calibration_help">Introduceți citirea unui aparat de măsurare fiabil al nivelului sonor. Această corecție într-un singur punct va fi salvată.</string>
+    <string name="calibration_unavailable">Așteptați o citire de la microfon înainte de calibrare.</string>
+    <string name="calibration_saved">Calibrare salvată</string>
+    <string name="calibration_reset">Calibrare resetată</string>
+    <string name="reference_range">Introduceți o referință de la %1$d la %2$d dB.</string>
+    <string name="use_custom_zones">Activează limitele personalizate ale scalei</string>
+    <string name="edit_levels">Editează nivelurile</string>
+    <string name="thresholds_title">Nivelurile scalei</string>
+    <string name="thresholds_help">Setați intervalul și tranzițiile scalei. Valorile trebuie să crească de la minim la maxim.</string>
+    <string name="gauge_minimum">Minimul scalei, dB</string>
+    <string name="orange_boundary">De la verde la portocaliu, dB</string>
+    <string name="red_boundary">De la portocaliu la roșu, dB</string>
+    <string name="gauge_maximum">Maximul scalei, dB</string>
+    <string name="thresholds_invalid">Folosiți valori crescătoare de la 20 la 120 dB: min., portocaliu, roșu, max.</string>
+    <string name="thresholds_saved">Limitele scalei au fost salvate</string>
+    <string name="save">Salvează</string>
+    <string name="cancel">Anulează</string>
+    <string name="reset">Resetează</string>
+</resources>

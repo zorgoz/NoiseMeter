@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Подготовка на микрофона…</string>
+    <string name="status_listening">Слушане</string>
+    <string name="status_permission_required">Необходимо е разрешение за микрофона.</string>
+    <string name="status_permission_denied">Достъпът до микрофона е отказан. Разрешете го в системните настройки, за да измервате шума.</string>
+    <string name="status_microphone_unavailable">Микрофонът не е наличен на това устройство.</string>
+    <string name="status_microphone_start_failed">Микрофонът не можа да бъде стартиран.</string>
+    <string name="status_microphone_read_error">Отчитането от микрофона спря неочаквано.</string>
+    <string name="status_audio_permission_missing">Разрешението за микрофона не е дадено.</string>
+    <string name="status_microphone_busy">Микрофонът се използва или не е наличен.</string>
+    <string name="calibrate">Калибриране</string>
+    <string name="keep_screen_on">Екранът да остава включен по време на измерване</string>
+    <string name="calibration_title">Калибриране на NoiseMeter</string>
+    <string name="calibration_reference">Референтна стойност в dB</string>
+    <string name="calibration_measured">Измерена стойност: %1$.1f dB</string>
+    <string name="calibration_help">Въведете показание от надежден измервател на нивото на звука. Тази едноточкова корекция ще бъде запазена.</string>
+    <string name="calibration_unavailable">Изчакайте показание от микрофона, преди да калибрирате.</string>
+    <string name="calibration_saved">Калибрирането е запазено</string>
+    <string name="calibration_reset">Калибрирането е нулирано</string>
+    <string name="reference_range">Въведете референтна стойност от %1$d до %2$d dB.</string>
+    <string name="use_custom_zones">Разрешаване на потребителски граници на скалата</string>
+    <string name="edit_levels">Редактиране на нивата</string>
+    <string name="thresholds_title">Нива на скалата</string>
+    <string name="thresholds_help">Задайте обхвата и преходите на скалата. Стойностите трябва да се увеличават от минимум към максимум.</string>
+    <string name="gauge_minimum">Минимум на скалата, dB</string>
+    <string name="orange_boundary">От зелено към оранжево, dB</string>
+    <string name="red_boundary">От оранжево към червено, dB</string>
+    <string name="gauge_maximum">Максимум на скалата, dB</string>
+    <string name="thresholds_invalid">Използвайте нарастващи стойности от 20 до 120 dB: мин., оранжево, червено, макс.</string>
+    <string name="thresholds_saved">Границите на скалата са запазени</string>
+    <string name="save">Запази</string>
+    <string name="cancel">Отказ</string>
+    <string name="reset">Нулирай</string>
+</resources>

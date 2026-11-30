@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Qed jitħejja l-mikrofonu…</string>
+    <string name="status_listening">Qed jisma\'</string>
+    <string name="status_permission_required">Il-permess għall-mikrofonu huwa meħtieġ.</string>
+    <string name="status_permission_denied">Il-permess għall-mikrofonu ġie miċħud. Ippermettih fil-issettjar tas-sistema biex tkejjel il-ħsejjes.</string>
+    <string name="status_microphone_unavailable">Il-mikrofonu mhuwiex disponibbli fuq dan l-apparat.</string>
+    <string name="status_microphone_start_failed">Il-mikrofonu ma setax jinbeda.</string>
+    <string name="status_microphone_read_error">Il-qari tal-mikrofonu waqaf b\'mod mhux mistenni.</string>
+    <string name="status_audio_permission_missing">Il-permess għall-mikrofonu mhuwiex mogħti.</string>
+    <string name="status_microphone_busy">Il-mikrofonu qed jintuża jew mhuwiex disponibbli.</string>
+    <string name="calibrate">Ikkalibra</string>
+    <string name="keep_screen_on">Żomm l-iskrin mixgħul waqt il-kejl</string>
+    <string name="calibration_title">Ikkalibra NoiseMeter</string>
+    <string name="calibration_reference">Valur ta\' referenza f\'dB</string>
+    <string name="calibration_measured">Valur imkejjel: %1$.1f dB</string>
+    <string name="calibration_help">Daħħal qari minn tagħmir affidabbli tal-kejl tal-livell tal-ħoss. Din il-korrezzjoni b\'punt wieħed se tiġi ssejvjata.</string>
+    <string name="calibration_unavailable">Stenna l-qari tal-mikrofonu qabel ma tikkalibra.</string>
+    <string name="calibration_saved">Il-kalibrazzjoni ġiet issejvjata</string>
+    <string name="calibration_reset">Il-kalibrazzjoni ġiet restawrata</string>
+    <string name="reference_range">Daħħal referenza minn %1$d sa %2$d dB.</string>
+    <string name="use_custom_zones">Attiva l-konfini personalizzati tal-iskala</string>
+    <string name="edit_levels">Editja l-livelli</string>
+    <string name="thresholds_title">Livelli tal-iskala</string>
+    <string name="thresholds_help">Issettja l-firxa u t-tranżizzjonijiet tal-iskala. Il-valuri jridu jiżdiedu mill-minimu sal-massimu.</string>
+    <string name="gauge_minimum">Minimu tal-iskala, dB</string>
+    <string name="orange_boundary">Aħdar għal oranġjo, dB</string>
+    <string name="red_boundary">Oranġjo għal aħmar, dB</string>
+    <string name="gauge_maximum">Massimu tal-iskala, dB</string>
+    <string name="thresholds_invalid">Uża valuri dejjem jikbru minn 20 sa 120 dB: min., oranġjo, aħmar, mass.</string>
+    <string name="thresholds_saved">Il-konfini tal-iskala ġew issejvjati</string>
+    <string name="save">Issejvja</string>
+    <string name="cancel">Ikkanċella</string>
+    <string name="reset">Irrisettja</string>
+</resources>

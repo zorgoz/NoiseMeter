@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoiseMeter</string>
+    <string name="db_value">%1$.1f dB</string>
+    <string name="no_db_value">-- dB</string>
+    <string name="status_starting">Mikrofona sagatavošana…</string>
+    <string name="status_listening">Klausīšanās</string>
+    <string name="status_permission_required">Nepieciešama mikrofona atļauja.</string>
+    <string name="status_permission_denied">Mikrofona atļauja ir liegta. Lai mērītu troksni, ieslēdziet to sistēmas iestatījumos.</string>
+    <string name="status_microphone_unavailable">Šajā ierīcē mikrofonas nav pieejams.</string>
+    <string name="status_microphone_start_failed">Mikrofonu neizdevās palaist.</string>
+    <string name="status_microphone_read_error">Mikrofona nolasīšana negaidīti pārtrūka.</string>
+    <string name="status_audio_permission_missing">Mikrofona lietošana nav atļauta.</string>
+    <string name="status_microphone_busy">Mikrofons tiek lietots vai nav pieejams.</string>
+    <string name="calibrate">Kalibrēt</string>
+    <string name="keep_screen_on">Mērīšanas laikā turēt ekrānu ieslēgtu</string>
+    <string name="calibration_title">NoiseMeter kalibrēšana</string>
+    <string name="calibration_reference">Atsauces vērtība dB</string>
+    <string name="calibration_measured">Izmērītā vērtība: %1$.1f dB</string>
+    <string name="calibration_help">Ievadiet uzticama skaņas līmeņa mērītāja rādījumu. Šī vienpunkta korekcija tiks saglabāta.</string>
+    <string name="calibration_unavailable">Pirms kalibrēšanas uzgaidiet mikrofona rādījumu.</string>
+    <string name="calibration_saved">Kalibrēšana saglabāta</string>
+    <string name="calibration_reset">Kalibrēšana atiestatīta</string>
+    <string name="reference_range">Ievadiet atsauces vērtību no %1$d līdz %2$d dB.</string>
+    <string name="use_custom_zones">Iespējot pielāgotas skalas robežas</string>
+    <string name="edit_levels">Rediģēt līmeņus</string>
+    <string name="thresholds_title">Skalas līmeņi</string>
+    <string name="thresholds_help">Iestatiet skalas diapazonu un pārejas. Vērtībām jāpieaug no minimuma līdz maksimumam.</string>
+    <string name="gauge_minimum">Skalas minimums, dB</string>
+    <string name="orange_boundary">No zaļās uz oranžo, dB</string>
+    <string name="red_boundary">No oranžās uz sarkano, dB</string>
+    <string name="gauge_maximum">Skalas maksimums, dB</string>
+    <string name="thresholds_invalid">Izmantojiet pieaugošas vērtības no 20 līdz 120 dB: min., oranža, sarkana, maks.</string>
+    <string name="thresholds_saved">Skalas robežas saglabātas</string>
+    <string name="save">Saglabāt</string>
+    <string name="cancel">Atcelt</string>
+    <string name="reset">Atiestatīt</string>
+</resources>
