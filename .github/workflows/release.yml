@@ -1,0 +1,94 @@
+name: Release signed APK
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    name: Build and release APK
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+
+      - name: Set up Java
+        uses: actions/setup-java@c5195efecf7bdfc987ee8bae7a71cb8b11521c00 # v4.7.1
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Build, sign, and verify APK
+        id: build
+        shell: bash
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+        run: |
+          set -euo pipefail
+          set +x
+          umask 077
+
+          : "${ANDROID_KEYSTORE_BASE64:?ANDROID_KEYSTORE_BASE64 is required}"
+          : "${ANDROID_KEYSTORE_PASSWORD:?ANDROID_KEYSTORE_PASSWORD is required}"
+          : "${ANDROID_KEY_ALIAS:?ANDROID_KEY_ALIAS is required}"
+          printf '::add-mask::%s\n' "$ANDROID_KEYSTORE_PASSWORD"
+          printf '::add-mask::%s\n' "$ANDROID_KEY_ALIAS"
+
+          cleanup() {
+            rm -rf -- .signing
+          }
+          trap cleanup EXIT HUP INT TERM
+
+          mkdir -p .signing
+          printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > .signing/release-keystore.jks
+          {
+            printf 'storeFile=.signing/release-keystore.jks\n'
+            printf 'storePassword=%s\n' "$ANDROID_KEYSTORE_PASSWORD"
+            printf 'keyAlias=%s\n' "$ANDROID_KEY_ALIAS"
+            printf 'keyPassword=%s\n' "$ANDROID_KEYSTORE_PASSWORD"
+          } > .signing/keystore.properties
+
+          bash ./gradlew --no-daemon testReleaseUnitTest lintRelease assembleRelease
+
+          mapfile -d '' apks < <(find app/build/outputs/apk/release -maxdepth 1 -type f -name '*.apk' -print0)
+          if [[ "${#apks[@]}" -ne 1 ]]; then
+            printf 'Expected exactly one release APK, found %s.\n' "${#apks[@]}" >&2
+            exit 1
+          fi
+
+          apksigner_path="$(
+            find "$ANDROID_HOME/build-tools" -type f -name apksigner -print |
+              sort -V |
+              tail -n 1
+          )"
+          if [[ -z "$apksigner_path" ]]; then
+            printf 'apksigner was not found in the installed Android SDK.\n' >&2
+            exit 1
+          fi
+          "$apksigner_path" verify --verbose --print-certs "${apks[@]}"
+
+          artifact_path="$RUNNER_TEMP/NoiseMeter-${GITHUB_REF_NAME}.apk"
+          cp -- "${apks[0]}" "$artifact_path"
+          printf 'apk-path=%s\n' "$artifact_path" >> "$GITHUB_OUTPUT"
+
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          APK_PATH: ${{ steps.build.outputs.apk-path }}
+        run: >-
+          gh release create "$GITHUB_REF_NAME" "$APK_PATH"
+          --repo "$GITHUB_REPOSITORY"
+          --verify-tag
+          --title "$GITHUB_REF_NAME"
+          --generate-notes
